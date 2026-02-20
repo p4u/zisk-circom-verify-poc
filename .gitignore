@@ -1,0 +1,23 @@
+# Rust build artifacts
+/target/
+
+# Generated benchmark/input artifacts
+/build/
+
+# Cargo / rustup local overrides
+/.cargo/
+rust-toolchain
+rust-toolchain.toml
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local env files
+.env
+.env.*
